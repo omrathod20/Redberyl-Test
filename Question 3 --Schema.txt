@@ -1,0 +1,23 @@
+create table parkingzone (ZoneId number primary key , name varchar(50) )
+
+create table parkingspot ( SpotId number primary key , ZoneId number)
+
+create table Ref_ParkingZone ( RefId number , occupied Boolean not null) 
+
+insert into parkingZone values( 1, 'om');
+insert into parkingspot values( 101, 1);
+insert into Ref_ParkingZone values( 1 , 'true');
+
+
+select * 
+from parkingZone ;
+
+select * 
+from parkingspot ;
+
+select * 
+from Ref_parkingZone ;
+
+
+
+
